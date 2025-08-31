@@ -1,0 +1,71 @@
+@import url(reset.css);
+body{
+    font-size: 20px;
+}
+.conteiner{
+    width: 1200px;
+    margin: 0 auto;
+}
+.fz-0{
+    font-size: 0px;
+}
+.dis-inl-b{
+    display: inline-block;
+    font-size: 22px;
+}
+.clearfix::after{
+    content: "";
+    display: block;
+    clear: both;
+}
+.float-l{
+    float: left;
+}
+.dis-flex{
+    display: flex;
+}
+.outl-blue{
+    outline: 2px solid blue;
+}
+.w-400{
+    width: 400px;
+}
+.w-800{
+    width: 800px;
+}
+.h-400{
+    height: 400px;
+}
+.h-200{
+    height: 200px;
+}
+.h-133{
+    height: 133.3333px;
+}
+.h-100{
+    height: 100px;
+}
+.outl-red{
+    outline: 2px solid red;
+}
+.backg-violet{
+    background: violet;
+}
+.backg-green{
+    background: green;
+}
+.backg-orange{
+    background: orange;
+}
+.backg-purple{
+    background: purple;
+}
+.backg-orchid{
+    background: orchid;
+}
+.backg-brown{
+    background: brown;
+}
+.backg-peru{
+    background: peru;
+}
